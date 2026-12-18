@@ -1,8 +1,9 @@
 ---
 name: Solar Solutions
 description: >-
-  Comprehensive solar energy systems for residential, commercial, and industrial
-  applications designed for maximum efficiency.
+  AEDB/PPIB Category C-1 certified solar power solutions, NEPRA net metering,
+  and hybrid solar installations across Gujranwala, Lahore, Islamabad, and
+  Punjab for residential, commercial, and industrial clients.
 coverImage: /photo-1509391366360-2e959784a276.avif
 blocks:
   - sectionHeading: ''

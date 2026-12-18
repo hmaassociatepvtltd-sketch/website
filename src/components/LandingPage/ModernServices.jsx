@@ -87,7 +87,7 @@ export const ModernServices = ({ servicesData = [], ...props }) => {
             title: "Construction Services",
             description: "PEC C1 licensed turnkey construction services delivering robust infrastructure, commercial developments, and modern sustainable architecture across Pakistan.",
             linkText: "Explore Construction",
-            link: "/services/Construction-Services",
+            link: "/services/Construction",
             image: "/11-Tips-for-Effective-Construction-Site-Management-Procore-Blog-Hero--768x384.png",
             iconName: "shield",
             featured: false,

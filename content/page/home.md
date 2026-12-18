@@ -1,5 +1,5 @@
 ---
-title: Hello
+title: Home
 blocks:
   - sectionHeading: ''
     slideDuration: 10000
@@ -12,6 +12,7 @@ blocks:
         animationType: fade-zoom
         backgroundImage: /23985244_6876539.jpg
         buttonText: Contact Us
+        buttonLink: /#contact
         buttonStyle: secondary-glass
         secondaryButtonText: ''
       - slideHeading: Turnkey MEP Engineering Services
@@ -22,6 +23,7 @@ blocks:
         animationType: fade-zoom
         backgroundImage: /MEP-Plan-in-Construction-IMG_1.webp
         buttonText: Contact Us
+        buttonLink: /#contact
         buttonStyle: secondary-glass
         secondaryButtonText: ''
       - slideHeading: Premier Construction & Infrastructure
@@ -32,6 +34,7 @@ blocks:
         animationType: fade-zoom
         backgroundImage: /AdobeStock_290512663-scaled.webp
         buttonText: Contact Us
+        buttonLink: /#contact
         buttonStyle: secondary-glass
       - slideHeading: Tier-1 Solar Power Solutions
         subHeading: High-Efficiency Solar Systems for Commercial & Residential Properties
@@ -41,7 +44,7 @@ blocks:
         animationType: fade-zoom
         backgroundImage: /Gemini_Generated_Image_7gq3p7gq3p7gq3p7.png
         buttonText: Contact Us
-        buttonLink: ''
+        buttonLink: /#contact
         buttonStyle: secondary-glass
     _template: animatedHeroSection
   - image: /5.jpeg
@@ -98,7 +101,7 @@ blocks:
         description: >-
           PEC C1 licensed construction services delivering robust structural
           foundations, commercial complexes, and sustainable architecture.
-        link: services/Construction-Services
+        link: /services/Construction
         image: /parth-savani-nZz9i0YxEQw-unsplash.jpg
         iconName: shield
         featured: false
@@ -107,7 +110,7 @@ blocks:
           Precision electrical distribution, HVAC climate control, and
           mechanical engineering for industrial plants and commercial
           facilities.
-        link: services/MEP-Services
+        link: /services/MEP-Services
         image: /andrew-hall-J7t5Ks8tpk8-unsplash.jpg
         iconName: users
         featured: false
@@ -115,7 +118,7 @@ blocks:
         description: >
           Tier-1 AEDB/PPIB certified solar power engineering, hybrid & on-grid
           installations, and utility-scale energy storage.
-        link: services/Solar-Solutions
+        link: /services/Solar-Solutions
         image: /Clean_the_Dirt_202603311401.png
         iconName: sun
         featured: true

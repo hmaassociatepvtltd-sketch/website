@@ -51,7 +51,72 @@ export default async function Page(props) {
         );
     }
 
-    return(
-        <SingleProduct product={data} />
-    )
+    const baseUrl = "https://www.hmago.com";
+    const productName = data?.name || "Solar & MEP Equipment";
+    const category = data?._sys?.breadcrumbs?.[0] || "Products";
+    const rawImage = data?.coverImage || data?.image || "/products/5.jpg";
+    const imageUrl = typeof rawImage === "string" && rawImage.startsWith("http")
+        ? rawImage
+        : `${baseUrl}${rawImage?.startsWith("/") ? rawImage : `/${rawImage}`}`;
+    const extractPlainText = (desc) => {
+        if (!desc) return "";
+        if (typeof desc === "string") return desc;
+        if (desc?.children && Array.isArray(desc.children)) {
+            return desc.children.map((c) => c.children?.map((t) => t.text).join("") || "").join(" ").trim();
+        }
+        return "";
+    };
+    const productDescription = extractPlainText(data?.description) || `${productName} supplied by HMA Associates (SMC-Private) Limited.`;
+
+    const productSchema = data ? {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": productName,
+        "description": productDescription,
+        "image": imageUrl,
+        "category": category,
+        "url": `${baseUrl}/products/detail/${id}`,
+        "brand": {
+            "@type": "Brand",
+            "name": productName.split(" ")[0] || "HMA Associates",
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": `${baseUrl}/quotation`,
+            "priceCurrency": "PKR",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+                "@type": "Organization",
+                "name": "HMA Associates (SMC-Private) Limited",
+                "url": baseUrl,
+            },
+        },
+    } : null;
+
+    const breadcrumbSchema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": baseUrl },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": `${baseUrl}/products` },
+            { "@type": "ListItem", "position": 3, "name": category, "item": `${baseUrl}/products/${category}` },
+            { "@type": "ListItem", "position": 4, "name": productName, "item": `${baseUrl}/products/detail/${id}` },
+        ],
+    };
+
+    return (
+        <>
+            {productSchema && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+                />
+            )}
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
+            <SingleProduct product={data} />
+        </>
+    );
 }

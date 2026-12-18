@@ -10,7 +10,7 @@ export const HeroSection = (props) => {
     return (
         <div
             style={{
-                backgroundImage: `url('${props?.backgroundImage || 'https://aptinverex.com/assets/img/update1/hero/hero_bg_8_2.png'}')`,
+                backgroundImage: `url('${props?.backgroundImage || '/Landing%20Page/hero_bg_8_2.png'}')`,
             }}
             className={'w-full bg-cover bg-no-repeat py-10 h-full relative justify-center items-center flex flex-col'}
         >

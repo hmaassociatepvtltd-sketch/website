@@ -20,7 +20,7 @@ export const LocationBlock = (props) => {
     const phone = props?.phone || "+92 55 3828498";
     const mobilePhone = props?.mobilePhone || "+92 309 7778006";
     const email = props?.email || "info@hmago.com";
-    const website = props?.website || "http://www.hmago.com/";
+    const website = props?.website || "https://www.hmago.com/";
 
     const rawOperatingHours =
         props?.operatingHours || "Monday - Saturday: 9:00 AM - 6:00 PM\n(Sunday Closed)";

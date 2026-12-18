@@ -45,18 +45,18 @@ export async function generateMetadata() {
         },
         description: siteDescription,
         keywords: siteKeywords,
-        metadataBase: new URL("https://hmaassociate.com"),
+        metadataBase: new URL("https://www.hmago.com"),
         alternates: {
             canonical: "./",
         },
         openGraph: {
             title: siteTitle,
             description: siteDescription,
-            url: "https://hmaassociate.com",
+            url: "https://www.hmago.com",
             siteName: "HMA Associates (SMC-Private) Limited",
             images: [
                 {
-                    url: "https://hmaassociate.com/assets/Fulllogo.png",
+                    url: "https://www.hmago.com/assets/Fulllogo.png",
                     width: 1200,
                     height: 630,
                     alt: "HMA Associates Solar Power Solutions & MEP Engineering Gujranwala",
@@ -69,7 +69,7 @@ export async function generateMetadata() {
             card: "summary_large_image",
             title: siteTitle,
             description: siteDescription,
-            images: ["https://hmaassociate.com/assets/Fulllogo.png"],
+            images: ["https://www.hmago.com/assets/Fulllogo.png"],
         },
         robots: {
             index: true,
@@ -121,8 +121,10 @@ export default async function RootLayout({ children }) {
 
     return (
         <html lang="en">
-            <body className={`${josefinSans.variable} ${poppins.variable} antialiased`}>
+            <head>
                 <JsonLd />
+            </head>
+            <body className={`${josefinSans.variable} ${poppins.variable} antialiased`}>
                 <PageLoader />
                 <Navbar logo={siteSettings?.data?.site?.navbarLogo} serviceTypes={serviceTypes} productTypes={productTypes} />
                 {children}

@@ -23,17 +23,17 @@ import { CertificateCard } from "./CertificateCard";
 import { ContentShowroom } from "./ContentShowroom";
 import { DirectorMessage } from "./DirectorMessage";
 import { AboutUsBlock } from "./AboutUsBlock";
+import { AllWorks } from "@/components/LandingPage/About/AllWorks";
+import { LocationBlock } from "./LocationBlock";
+import { ClientShowcase } from "./ClientShowcase";
+import { EmployeeShowcase } from "./EmployeeShowcase";
 
-// Lazy-loaded heavy components for mobile performance
+// Lazy-loaded interactive/secondary components
 const ContactForm = dynamic(() => import("@/components/LandingPage/ContactForm").then(mod => mod.ContactForm));
-const AllWorks = dynamic(() => import("@/components/LandingPage/About/AllWorks").then(mod => mod.AllWorks));
 const Gallery = dynamic(() => import("@/components/LandingPage/Gallery").then(mod => mod.Gallery));
 const CalculatorForm = dynamic(() => import("./CalculatorForm").then(mod => mod.CalculatorForm));
 const ModernCalculator = dynamic(() => import("./ModernCalculator").then(mod => mod.ModernCalculator));
 const ProjectCardsGrid = dynamic(() => import("./ProjectCardsGrid").then(mod => mod.ProjectCardsGrid));
-const LocationBlock = dynamic(() => import("./LocationBlock").then(mod => mod.LocationBlock));
-const ClientShowcase = dynamic(() => import("./ClientShowcase").then(mod => mod.ClientShowcase));
-const EmployeeShowcase = dynamic(() => import("./EmployeeShowcase").then(mod => mod.EmployeeShowcase));
 
 export const PageComponent = ({ partners = [], services = [], products = [], works = [], ...props }) => {
 
@@ -127,17 +127,11 @@ export const PageComponent = ({ partners = [], services = [], products = [], wor
                     case "PageBlocksGallery": {
                         return <Gallery {...block} key={index} />
                     }
-                    case "PageBlocksCalculator": {
-                        return <CalculatorForm {...block} key={index} />
-                    }
                     case "PageBlocksServices": {
                         return <Services {...block} servicesData={services} key={index} />
                     }
                     case "PageBlocksModernServices": {
                         return <ModernServices {...block} servicesData={services} key={index} />
-                    }
-                    case "PageBlocksModernContainer": {
-                        return <ModernContainer {...block} key={index} />
                     }
                     case "PageBlocksClientShowcase": {
                         return <ClientShowcase {...block} key={index} />

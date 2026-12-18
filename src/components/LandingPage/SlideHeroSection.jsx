@@ -52,7 +52,7 @@ export const SlideHeroSection = (props) => {
                             <div
                                 className="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat"
                                 style={{
-                                    backgroundImage: `url('${slide?.backgroundImage || 'https://aptinverex.com/assets/img/update1/hero/hero_bg_8_2.png'}')`,
+                                    backgroundImage: `url('${slide?.backgroundImage || '/Landing%20Page/hero_bg_8_2.png'}')`,
                                 }}
                             />
                         )}

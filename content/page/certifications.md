@@ -34,8 +34,8 @@ blocks:
       - text: Federal & Provincial Infrastructure Tender Authorization
     verificationLink: 'https://pec.org.pk'
     _template: certificateCard
-  - badgeText: AEDB Category V1 Certified Solar Provider
-    title: Alternative Energy Development Board (AEDB V1 License)
+  - badgeText: AEDB Category C-1 Certified Solar Provider
+    title: Alternative Energy Development Board (AEDB C-1 License)
     issuingAuthority: AEDB / PPIB Ministry of Energy Pakistan
     licenseNumber: CR/26/301/C-1
     validity: Verified Active Solar Installer

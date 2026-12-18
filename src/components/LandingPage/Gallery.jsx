@@ -78,7 +78,7 @@ export const Gallery = (props) => {
                     <div className="text-center md:text-left space-y-2">
                         <h2
                             data-tina-field={tinaField(props, "title")}
-                            className="text-3xl md:text-5xl font-bold font-josefin-sans tracking-tight text-gray-900 dark:text-gray-10"
+                            className="text-3xl md:text-5xl font-bold font-josefin-sans tracking-tight text-gray-900 dark:text-gray-100"
                         >
                             {props.title}
                         </h2>

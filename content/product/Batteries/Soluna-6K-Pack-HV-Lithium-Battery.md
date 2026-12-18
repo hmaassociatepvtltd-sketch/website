@@ -1,6 +1,6 @@
 ---
 image: /products/batteries-1.jpg
-name: Soluna 5K Pack High-Voltage Lithium Battery (5kWh)
+name: Soluna 6K Pack High-Voltage Lithium Battery (6.14kWh)
 coverImage: /fsdfsdf.png
 images:
   - image: /products/batteries-1.jpg

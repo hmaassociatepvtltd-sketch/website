@@ -16,27 +16,6 @@ blocks:
         buttonLink: /#contact
     _template: animatedHeroSection
   - _template: aboutUsBlock
-  - subHeading: HMA ASSOCIATES & CO
-    heading: About Us
-    text: >
-      HMA Associates (SMC-Private) Limited is a trusted name in
-      Construction,Renewable Energy Solutions, Engineering Design, and MEP
-      Services across Pakistan. The company possesses good experience in
-      specialized nature of work, leveraging a team of skilled professionals and
-      advanced technology to deliver reliable, efficient, and sustainable built
-      environments tailored to the needs of residential, commercial, and
-      institutional clients.
-
-
-      As a PEC-licensed C1 Constructor, we are authorized to execute large-scale
-      projects with precision and excellence. In addition, our AEDB/PPIB
-      certification as a certified solar installer empowers us to deliver Large
-      Scale Projects in compliance with national renewable energy standards. Our
-      strength lies in delivering reliable, cost-effective, and tailored
-      solutions that meet the unique needs of every client.
-    image: /Landing%20Page/why_7.png
-    direction: right
-    _template: container
   - subHeading: ' More Info'
     heading: Our Mission
     text: >

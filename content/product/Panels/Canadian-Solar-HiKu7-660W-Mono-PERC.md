@@ -1,9 +1,9 @@
 ---
-image: https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80
+image: /products/5.jpg
 name: Canadian Solar HiKu7 Mono PERC 660W Solar PV Module
-coverImage: https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80
+coverImage: /products/5.jpg
 images:
-  - image: https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80
+  - image: /products/5.jpg
 description: >-
   Ultra-high power 660W Monocrystalline PERC solar panel engineered for commercial rooftop and ground-mounted solar installations.
 detailDescription: >

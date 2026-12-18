@@ -103,25 +103,6 @@ body {
   background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 50%, #e2e8f0 100%) fixed !important;
 }
 
-/* Seamless light sections - continuous fixed background without section boundary seams */
-section.bg-slate-50,
-section.bg-slate-50\/90,
-section.bg-slate-50\/80,
-section.bg-slate-50\/50,
-section.bg-white,
-section.bg-gray-50,
-div.bg-slate-50,
-div.bg-slate-50\/50 {
-  background: transparent !important;
-  border-top-color: transparent !important;
-  border-bottom-color: transparent !important;
-}
-
-/* Smooth subtle gradient for floating card elements */
-div.bg-white:not(button):not(input) {
-  background-image: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
-}
-
 :root {
   color-scheme: light;
   --radius: 0.625rem;
@@ -176,6 +157,25 @@ div.bg-white:not(button):not(input) {
   .prose-lg p,
   .prose-xl p {
     text-align: justify;
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 5vw + 1rem, 4.5rem);
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3.5vw + 1rem, 3.25rem);
+    line-height: 1.15;
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 2vw + 1rem, 2rem);
+    line-height: 1.25;
+  }
+
+  h4 {
+    font-size: clamp(1.1rem, 1.5vw + 0.8rem, 1.5rem);
   }
 }
 
@@ -892,32 +892,12 @@ body {
   overflow-x: hidden;
 }
 
-h1 {
-  font-size: clamp(2.25rem, 5vw + 1rem, 4.5rem);
-  line-height: 1.1;
-}
-
-h2 {
-  font-size: clamp(1.75rem, 3.5vw + 1rem, 3.25rem);
-  line-height: 1.15;
-}
-
-h3 {
-  font-size: clamp(1.25rem, 2vw + 1rem, 2rem);
-  line-height: 1.25;
-}
-
-h4 {
-  font-size: clamp(1.1rem, 1.5vw + 0.8rem, 1.5rem);
-}
-
 img,
 video {
   max-width: 100%;
   height: auto;
 }
 
-button,
 a.btn,
 input[type="button"],
 input[type="submit"] {
@@ -960,23 +940,6 @@ input[type="submit"] {
   section {
     content-visibility: auto;
     contain-intrinsic-size: 800px;
-  }
-
-  /* GPU Acceleration overrides for animations & paint effects */
-  * {
-    /* Disable expensive blur effects on mobile for better GPU framerate */
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-
-    /* Simplify expensive shadows on mobile */
-    box-shadow: none !important;
-  }
-
-  /* Preserve essential background colors when blur is removed */
-  .bg-white\/10,
-  .bg-white\/20,
-  .bg-slate-900\/80 {
-    background-color: rgba(15, 23, 42, 0.95) !important;
   }
 }
 

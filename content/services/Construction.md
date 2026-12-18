@@ -1,8 +1,8 @@
 ---
 name: Construction
 description: >-
-  High-quality construction services delivering robust infrastructure with a
-  focus on modern engineering and sustainability
+  PEC C1 & GHQ MES Category 'A' licensed turnkey commercial and residential
+  construction services across Gujranwala, Lahore, Islamabad, and Punjab.
 coverImage: /photo-1541888946425-d81bb19240f5.avif
 blocks:
   - sectionHeading: ''

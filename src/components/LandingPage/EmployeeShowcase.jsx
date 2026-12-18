@@ -24,76 +24,27 @@ import {
 
 const DEFAULT_EMPLOYEES = [
     {
-        name: "Engr. Mehtab Bashir",
-        designation: "Principal Solar Engineer & Operations Lead",
-        department: "Solar Engineering",
-        image: "/hrui_AdobeStock_276818517_RV.jpg",
-        experience: "12+ Years Exp.",
-        email: "mehtab.bashir@hmaassociate.com",
-        phone: "+923097778006",
-        linkedin: "https://linkedin.com",
-        bio: "Principal Solar Engineer registered with AEDB & DHA Islamabad. Specializes in megawatt-scale industrial solar parks, NEPRA bi-directional net-metering interconnection, and DISCO grid synchronization.",
-        skills: ["Megawatt Solar Park Design", "NEPRA Net-Metering", "DISCO Grid Interconnection", "PvSyst Performance Yield"]
-    },
-    {
         name: "Haseeb Almas",
         designation: "Managing Partner & Executive Lead",
         department: "Executive Leadership",
-        image: "/11.png",
+        image: "/5.jpeg",
         experience: "15+ Years Exp.",
-        email: "haseeb.almas@hmaassociate.com",
-        phone: "+923097778006",
-        linkedin: "https://linkedin.com",
+        email: "haseeb.almas@hmago.com",
+        phone: "+923239303333",
+        linkedin: "https://www.linkedin.com/in/haseeb-almas-5b0b2549/",
         bio: "Executive lead driving corporate growth, strategic partnerships, and general construction contracting under PEC Category C1 licensing.",
         skills: ["Corporate Strategy", "PEC C1 Governance", "Heavy Civil Contracting", "EPC Procurement"]
     },
     {
-        name: "Engr. Usman Tariq",
-        designation: "Senior MEP Project Manager",
-        department: "MEP & Construction",
-        image: "/12.png",
-        experience: "10+ Years Exp.",
-        email: "usman.tariq@hmaassociate.com",
+        name: "Engr. Mehtab Bashir",
+        designation: "Solar Engineer & Operations Lead",
+        department: "Solar Engineering",
+        image: "/1727191706087.jpg",
+        experience: "12+ Years Exp.",
+        email: "mehtab.bashir@hmago.com",
         phone: "+923097778006",
-        linkedin: "https://linkedin.com",
-        bio: "Senior MEP Project Manager supervising high-voltage electrical installations, commercial HVAC ducting systems, and industrial plumbing projects.",
-        skills: ["High Voltage MEP", "HVAC Climate Engineering", "Site Safety Management", "Quantity Surveying"]
-    },
-    {
-        name: "Faisal Mughal",
-        designation: "Head of Commercial Sales & Client Affairs",
-        department: "Sales & Business Development",
-        image: "/13.png",
-        experience: "8+ Years Exp.",
-        email: "sales@hmaassociate.com",
-        phone: "+923097778006",
-        linkedin: "https://linkedin.com",
-        bio: "Commercial lead managing industrial solar proposals, net-metering ROI feasibility models, and corporate client relations.",
-        skills: ["Solar ROI Financial Feasibility", "Corporate Client Consultation", "Commercial Tendering", "CRM Operations"]
-    },
-    {
-        name: "Engr. Hamza Ali",
-        designation: "Lead Structural & Civil Engineer",
-        department: "MEP & Construction",
-        image: "/5.jpeg",
-        experience: "9+ Years Exp.",
-        email: "hamza.ali@hmaassociate.com",
-        phone: "+923097778006",
-        linkedin: "https://linkedin.com",
-        bio: "Structural design lead specializing in industrial foundation loads, commercial high-rise engineering, and earthquake-resistant grey structures.",
-        skills: ["Structural Analysis", "AutoCAD & ETABS", "Site Quality Control", "PEC Certified"]
-    },
-    {
-        name: "Zainab Shah",
-        designation: "Head of Procurement & Supply Chain",
-        department: "Executive Leadership",
-        image: "/f.png",
-        experience: "7+ Years Exp.",
-        email: "procurement@hmaassociate.com",
-        phone: "+923097778006",
-        linkedin: "https://linkedin.com",
-        bio: "Procurement manager directing Tier-1 solar panel imports, inverter inventory management, and vendor negotiations across Pakistan.",
-        skills: ["Supply Chain Operations", "Vendor Negotiation", "Tier-1 Solar Import", "Inventory Management"]
+        bio: "Principal Solar Engineer registered with AEDB & DHA Islamabad. Specializes in megawatt-scale industrial solar parks, NEPRA bi-directional net-metering interconnection, and DISCO grid synchronization.",
+        skills: ["Megawatt Solar Park Design", "NEPRA Net-Metering", "DISCO Grid Interconnection", "PvSyst Performance Yield"]
     }
 ];
 

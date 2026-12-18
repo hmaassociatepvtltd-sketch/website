@@ -39,20 +39,26 @@ export const SingleProduct = ({ product }) => {
     const productName = product?.name || "Premium Engineering Equipment";
     const categoryBreadcrumb = product?._sys?.breadcrumbs?.[0] || "Equipment";
 
-    // Robust Image Fallback Resolution
-    const fallbackImage = product?.coverImage || product?.image || "/products/Inverex-Nitrox-10-KW-3Ph-On-Grid-Solar-Inverter.jpg";
-    let images = [];
-    if (product?.images && product.images.length > 0) {
-        images = product.images.map((img) =>
-            typeof img === "string"
-                ? { image: img, alt: productName }
-                : img?.image
-                ? img
-                : { image: fallbackImage, alt: productName }
-        );
-    } else {
-        images = [{ image: fallbackImage, alt: productName }];
-    }
+    // Robust Image Fallback Resolution (prioritize local coverImage over generic stock images)
+    const isGenericStock = (url) =>
+        typeof url === "string" && url.includes("images.unsplash.com/photo-1509391366360-2e959784a276");
+    const fallbackImage =
+        (product?.coverImage && !isGenericStock(product.coverImage) ? product.coverImage : null) ||
+        (product?.image && !isGenericStock(product.image) ? product.image : null) ||
+        "/products/Inverex-Nitrox-10-KW-3Ph-On-Grid-Solar-Inverter.jpg";
+    const galleryImages = (product?.images || [])
+        .map((img) => (typeof img === "string" ? img : img?.image))
+        .filter((url) => Boolean(url) && !isGenericStock(url));
+    const uniqueUrls = Array.from(
+        new Set([
+            ...(product?.coverImage && !isGenericStock(product.coverImage) ? [product.coverImage] : []),
+            ...galleryImages,
+        ])
+    );
+    const images = (uniqueUrls.length > 0 ? uniqueUrls : [fallbackImage]).map((url) => ({
+        image: url,
+        alt: productName,
+    }));
 
     const handleShare = () => {
         if (typeof window !== "undefined") {

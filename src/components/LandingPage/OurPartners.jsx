@@ -80,7 +80,7 @@ export const OurPartners = ({ partnersData = [], ...props }) => {
 
                     <Swiper
                         modules={[Autoplay, Navigation]}
-                        className="w-full !py-6 !px-2 overflow-visible"
+                        className="w-full py-6! px-2! overflow-visible"
                         slidesPerView={2}
                         spaceBetween={20}
                         speed={1200}
@@ -107,7 +107,7 @@ export const OurPartners = ({ partnersData = [], ...props }) => {
                         }}
                     >
                         {partnersData.map((item, index) => (
-                            <SwiperSlide key={index} className="!h-auto flex items-center justify-center">
+                            <SwiperSlide key={index} className="h-auto! flex items-center justify-center">
                                 {/* Semi-Square Squircle Glass Badge Shape Container */}
                                 <div className="w-full h-36 sm:h-40 px-6 py-5 rounded-2xl sm:rounded-3xl bg-white hover:bg-slate-50 backdrop-blur-xl border border-white/40 shadow-xl hover:shadow-2xl hover:shadow-primary/30 flex items-center justify-center cursor-pointer transition-all duration-300 group hover:scale-[1.03] hover:-translate-y-0.5">
                                     <Image

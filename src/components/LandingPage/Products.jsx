@@ -187,13 +187,13 @@ export const Products = ({ productsData = [], ...props }) => {
                             1200: { slidesPerView: 4 },
                         }}
                         loop={filteredProducts.length >= 4}
-                        className="w-full !py-4 overflow-visible"
+                        className="w-full py-4! overflow-visible"
                     >
                         {filteredProducts?.map((product, index) => {
                             const category = product?._sys?.breadcrumbs?.[0] || "Equipment";
 
                             return (
-                                <SwiperSlide key={index} className="!h-auto flex flex-col">
+                                <SwiperSlide key={index} className="h-auto! flex flex-col">
                                     <div
                                         onClick={() => router.push(`/products/detail/${product._sys.basename}`)}
                                         className="group relative w-full h-full rounded-[2rem] p-5 border cursor-pointer transition-all duration-500 ease-out transform hover:-translate-y-2 flex flex-col justify-between space-y-4 bg-white dark:bg-zinc-900/90 border-slate-200/80 dark:border-zinc-800 hover:border-primary/50 shadow-lg hover:shadow-xl"
@@ -202,7 +202,7 @@ export const Products = ({ productsData = [], ...props }) => {
                                             {/* Product Cover Image Pedestal Frame */}
                                             <div className="relative w-full aspect-square rounded-[1.5rem] overflow-hidden bg-slate-50 dark:bg-zinc-800/90 p-4 border border-slate-100 dark:border-zinc-700/60 flex items-center justify-center shadow-inner shrink-0">
                                                 <Image
-                                                    src={product.coverImage || product.image || "/assets/1.png"}
+                                                    src={product.coverImage || product.image || "/products/5.jpg"}
                                                     alt={product.name}
                                                     fill
                                                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"

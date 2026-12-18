@@ -140,6 +140,7 @@ export const Footer = ({ site, productTypes = [], serviceTypes = [] }) => {
                                 { label: "Projects", href: "/work" },
                                 { label: "Certifications", href: "/certifications" },
                                 { label: "Our Clients", href: "/ourclients" },
+                                { label: "FAQ", href: "/faq" },
                                 { label: "Get Quotation", href: "/quotation" },
                             ].map((link, idx) => (
                                 <li key={idx}>
@@ -216,6 +217,9 @@ export const Footer = ({ site, productTypes = [], serviceTypes = [] }) => {
                         </Link>
                         <Link href="/work" className="hover:text-slate-400 transition-colors">
                             Portfolio
+                        </Link>
+                        <Link href="/faq" className="hover:text-slate-400 transition-colors">
+                            FAQ
                         </Link>
                     </div>
                 </div>

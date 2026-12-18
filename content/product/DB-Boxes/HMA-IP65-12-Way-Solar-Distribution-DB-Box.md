@@ -7,7 +7,7 @@ images:
   - image: >-
       https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80
 description: >
-  Weatherproof IP65 polycarbonate outdoor solar distribution box for 12-module
+  Weatherproof IP65 polycarbonate outdoor solar distribution box for 18-module
   AC/DC breakers, SPDs, and fuses.
 detailDescription: >
   # HMA Premium IP65 Waterproof Solar DB Box (18-Way)

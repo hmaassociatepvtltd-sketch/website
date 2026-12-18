@@ -11,7 +11,7 @@ export const ProjectPortfolio = (props) => {
     const [selectedImage, setSelectedImage] = useState(null);
 
     const clientName = props?.client_name || "Enterprise Solar Installation";
-    const location = props?.location || "Industrial Zone, NY";
+    const location = props?.location || "Gujranwala, Pakistan";
     const keyMetrics = props?.key_metrics || [];
     const gallery = props?.gallery || [];
     const details = props?.details;

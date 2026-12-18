@@ -16,8 +16,8 @@ export const Navbar = ({ productTypes = [], serviceTypes = [] }) => {
     const [mobileOpen, setMobileOpen] = useState(false);
     const pathname = usePathname();
 
-    // Coloured logo on Product Detail pages (/products/detail/*) and Quotation page (/quotation).
-    const isLightHeader = pathname.startsWith("/products/detail") || pathname === "/quotation";
+    // Coloured logo on Product Detail pages (/products/detail/*), Quotation (/quotation), and FAQ (/faq).
+    const isLightHeader = pathname.startsWith("/products/detail") || pathname === "/quotation" || pathname === "/faq";
     const isDarkHeader = !isLightHeader;
 
     const navLinks = [
@@ -26,6 +26,7 @@ export const Navbar = ({ productTypes = [], serviceTypes = [] }) => {
         { name: "Our Clients", href: "/ourclients" },
         { name: "Projects", href: "/work" },
         { name: "Certifications", href: "/certifications" },
+        { name: "FAQ", href: "/faq" },
     ];
 
     return (
@@ -120,6 +121,13 @@ export const Navbar = ({ productTypes = [], serviceTypes = [] }) => {
                                             className="px-4 py-2.5 rounded-xl hover:bg-white/10 hover:text-primary text-slate-200 text-sm font-medium transition-all duration-200 flex items-center justify-between group"
                                         >
                                             <span>Certifications</span>
+                                            <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-primary" />
+                                        </Link>
+                                        <Link
+                                            href="/faq"
+                                            className="px-4 py-2.5 rounded-xl hover:bg-white/10 hover:text-primary text-slate-200 text-sm font-medium transition-all duration-200 flex items-center justify-between group"
+                                        >
+                                            <span>FAQ</span>
                                             <ChevronRight className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-primary" />
                                         </Link>
                                     </div>

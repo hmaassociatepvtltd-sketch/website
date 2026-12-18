@@ -26,7 +26,6 @@ blocks:
         experience: 12+ Years Exp.
         email: mehtab.bashir@hmago.com
         phone: '+923097778006'
-        linkedin: 'https://linkedin.com'
         bio: >-
           Principal Solar Engineer registered with AEDB & DHA Islamabad.
           Specializes in megawatt-scale industrial solar parks, NEPRA
@@ -44,10 +43,9 @@ blocks:
         experience: 8+ Years Exp.
         email: ehtisham.saleem@hmago.com
         phone: '+923097778006'
-        linkedin: 'https://linkedin.com'
         bio: >-
-          Commercial lead managing industrial solar proposals, net-metering ROI
-          feasibility models, and corporate client relations.
+          Accounts Manager overseeing project accounting, billing, and financial
+          operations for solar, MEP, and construction contracts.
       - name: Saad Altaf
         designation: 'IT Officer '
         department: IT Department

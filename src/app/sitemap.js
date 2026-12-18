@@ -1,17 +1,20 @@
 import client from "../../tina/__generated__/client";
 
 export default async function sitemap() {
-    const baseUrl = "https://hmaassociate.com";
+    const baseUrl = "https://www.hmago.com";
 
     // Static Pages
     const staticRoutes = [
         "",
         "/about",
+        "/company-structure",
+        "/ourclients",
         "/certifications",
         "/work",
         "/quotation",
         "/products",
         "/services",
+        "/faq",
     ].map((route) => ({
         url: `${baseUrl}${route}`,
         lastModified: new Date().toISOString(),
@@ -36,11 +39,15 @@ export default async function sitemap() {
         console.error("Error fetching services for sitemap", e);
     }
 
-    // Dynamic Products
+    // Dynamic Products & Product Categories
     let productRoutes = [];
+    let productCategoryRoutes = [];
     try {
         const res = await client.queries.productConnection();
+        const categories = new Set();
         productRoutes = (res?.data?.productConnection?.edges || []).map((edge) => {
+            const category = edge?.node?._sys?.breadcrumbs?.[0];
+            if (category) categories.add(category);
             const basename = edge?.node?._sys?.basename || "";
             return {
                 url: `${baseUrl}/products/detail/${basename}`,
@@ -49,6 +56,12 @@ export default async function sitemap() {
                 priority: 0.7,
             };
         });
+        productCategoryRoutes = Array.from(categories).map((category) => ({
+            url: `${baseUrl}/products/${category}`,
+            lastModified: new Date().toISOString(),
+            changeFrequency: "weekly",
+            priority: 0.8,
+        }));
     } catch (e) {
         console.error("Error fetching products for sitemap", e);
     }
@@ -70,5 +83,5 @@ export default async function sitemap() {
         console.error("Error fetching works for sitemap", e);
     }
 
-    return [...staticRoutes, ...serviceRoutes, ...productRoutes, ...workRoutes];
+    return [...staticRoutes, ...serviceRoutes, ...productCategoryRoutes, ...productRoutes, ...workRoutes];
 }
